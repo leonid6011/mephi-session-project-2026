@@ -1,0 +1,2 @@
+system_u:object_r:httpd_sys_content_t:s0 /data/mephi-web
+-rw-r--r--. 1 mephi-admin mephi-devs unconfined_u:object_r:httpd_sys_content_t:s0 29 Jun 13 18:06 /data/mephi-web/index.html
